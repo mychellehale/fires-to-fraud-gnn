@@ -21,15 +21,7 @@ This pipeline addresses all three: it processes the full dataset, normalizes tim
 
 ## Results
 
-| Model | R² | RMSE | Evaluation |
-| :--- | :--- | :--- | :--- |
-| OLS (thesis) | 0.061 | 0.252 | LOO-CV |
-| GTWR (thesis) | 0.227 | 0.184 | LOO-CV, 6% of data |
-| GWR (thesis) | 0.361 | 0.078 | LOO-CV — not a spatial holdout |
-| GWR (2026, test) | -85.4 | 2.384 | True 20% spatial holdout |
-| **PanGAT (ours)** | **0.323** | **0.069** | **True 20% spatial holdout** |
-
-PanGAT is the only model in this table that generalizes to unseen locations. GWR's thesis R²=0.361 came from internal leave-one-out cross-validation — when rerun with a true holdout it collapses. See `docs/REFACTOR_OVERVIEW.md` for the full analysis.
+Being rerun. An earlier version of this README compared the graph model with GWR using different test cells, and picked the graph model's best checkpoint on its own test set. Those scores aren't comparable, so I've taken them down. New results will use the same held-out regions for every model.
 
 ---
 
@@ -53,10 +45,6 @@ research/
 ├── run_r_gtwr_only.R         # GTWR via R GWmodel (UTC-fixed, n=2000)
 ├── hovmoller.py              # Hovmöller diagram — validates 72hr lightning-PAN lag
 └── make_figures.py           # Publication figures for the write-up
-
-docs/
-├── REFACTOR_OVERVIEW.md      # Every change from thesis to 2026 pipeline, with rationale
-└── INTERVIEW_PREP.md         # Technical decision explanations and Q&A
 ```
 
 ---
