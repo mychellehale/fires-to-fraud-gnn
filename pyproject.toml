@@ -2,7 +2,7 @@
 name = "predictor"
 version = "0.1.0"
 description = "Spatio-Temporal Modeling: From Atmospheric Transport to Financial Fraud"
-authors = [{ name = "Mychelle Hale", email = "mychellehale@gmail.com" }]
+authors = [{ name = "Mychelle Hale" }]
 dependencies = [
     "pandas>=2.0.0",
     "numpy>=1.26.4,<2.0.0",  # Critical for Torch 2.2.2 compatibility
